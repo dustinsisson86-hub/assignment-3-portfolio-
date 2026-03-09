@@ -1,0 +1,66 @@
+body {
+    background-color: #e9dddd !important;
+}
+
+
+
+
+
+
+
+
+/* Global styles here... */
+
+
+/* ------------------------- */
+/* Contact Page Styles       */
+/* ------------------------- */
+
+.contact-container {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.contact-container label {
+    font-weight: 600;
+    margin-bottom: 6px;
+    display: block;
+}
+
+.contact-container input,
+.contact-container textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    margin-bottom: 15px;
+    font-size: 1rem;
+}
+
+.contact-container input:focus,
+.contact-container textarea:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 4px rgba(13,110,253,0.3);
+    outline: none;
+}
+
+.contact-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.contact-buttons button {
+    width: 48%;
+}
+
+.contact-title {
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: 700;
+    font-size: 1.8rem;
+}
